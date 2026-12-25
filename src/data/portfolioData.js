@@ -8,7 +8,7 @@ export const PROFILE = {
   email: "kandinaveen1998off@gmail.com",
   linkedin: "https://www.linkedin.com/in/naveen-kandi-45b257365",
   github: "https://github.com/KandiNaveen1998",
-  resumeUrl: "/Naveen_Kandi_Resume.pdf",
+  resumeUrl: `${import.meta.env.BASE_URL}Naveen_Kandi_Resume.pdf`,
   company: "Pacteazy Software Services",
   experienceYears: "3+",
   summary: [
