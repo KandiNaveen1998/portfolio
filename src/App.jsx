@@ -19,7 +19,7 @@ export default function App() {
     } catch {
       // ignore storage errors
     }
-    return 'dark';
+    return 'light';
   });
 
   const [selectedProject, setSelectedProject] = useState(null);
